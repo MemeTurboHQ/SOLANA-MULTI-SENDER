@@ -1,0 +1,310 @@
+/* 像素风格全局样式 */
+
+/* 基础像素风格字体 */
+.pixel-title {
+  font-family: 'Courier New', 'Monaco', 'SF Mono', monospace;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 0px rgba(255, 68, 68, 0.3);
+}
+
+.pixel-subtitle {
+  font-family: 'Courier New', 'Monaco', 'SF Mono', monospace;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.pixel-text {
+  font-family: 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+  font-weight: 500;
+}
+
+/* 新拟物风格阴影效果 */
+.shadow-neumorphism {
+  box-shadow: 
+    9px 9px 18px rgba(0, 0, 0, 0.1),
+    -9px -9px 18px rgba(255, 255, 255, 0.9);
+}
+
+.shadow-neumorphism-button {
+  box-shadow: 
+    6px 6px 12px rgba(255, 68, 68, 0.2),
+    -6px -6px 12px rgba(255, 255, 255, 0.8),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.3);
+}
+
+.shadow-neumorphism-button-hover {
+  box-shadow: 
+    3px 3px 6px rgba(255, 68, 68, 0.3),
+    -3px -3px 6px rgba(255, 255, 255, 0.9),
+    inset 4px 4px 8px rgba(255, 255, 255, 0.4);
+}
+
+.shadow-neumorphism-input {
+  box-shadow: 
+    inset 4px 4px 8px rgba(0, 0, 0, 0.1),
+    inset -4px -4px 8px rgba(255, 255, 255, 0.8);
+}
+
+.shadow-neumorphism-inner {
+  box-shadow: 
+    inset 3px 3px 6px rgba(0, 0, 0, 0.15),
+    inset -3px -3px 6px rgba(255, 255, 255, 0.7);
+}
+
+/* 像素风格按钮 */
+.pixel-button-primary {
+  font-family: 'SF Mono', 'Monaco', monospace !important;
+  font-weight: 600 !important;
+  letter-spacing: 1px !important;
+  background: linear-gradient(145deg, #FF4444, #FF6B6B) !important;
+  border: 2px solid #FF8E8E !important;
+  transition: all 0.2s ease !important;
+}
+
+.pixel-button-primary:hover {
+  background: linear-gradient(145deg, #FF6B6B, #FF4444) !important;
+  transform: translateY(-1px) !important;
+}
+
+.pixel-button-secondary {
+  font-family: 'SF Mono', 'Monaco', monospace !important;
+  font-weight: 600 !important;
+  letter-spacing: 1px !important;
+  background: linear-gradient(145deg, #f3f4f6, #e5e7eb) !important;
+  color: #374151 !important;
+  border: 2px solid #d1d5db !important;
+}
+
+.pixel-button-large {
+  font-family: 'SF Mono', 'Monaco', monospace;
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.pixel-button-text {
+  font-family: 'SF Mono', 'Monaco', monospace;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: all 0.2s ease;
+}
+
+.pixel-option-button {
+  font-family: 'SF Mono', 'Monaco', monospace;
+  font-weight: 600;
+  letter-spacing: 1px;
+  border: 2px solid transparent;
+}
+
+/* 像素风格输入框 */
+.pixel-input {
+  font-family: 'SF Mono', 'Monaco', monospace;
+  transition: all 0.2s ease;
+  border: 2px solid #e5e7eb;
+}
+
+.pixel-input:focus {
+  border-color: #FF4444 !important;
+  box-shadow: 
+    0 0 0 3px rgba(255, 68, 68, 0.1),
+    inset 4px 4px 8px rgba(0, 0, 0, 0.1),
+    inset -4px -4px 8px rgba(255, 255, 255, 0.8) !important;
+}
+
+/* 像素风格装饰元素 */
+.pixel-dots {
+  width: 20px;
+  height: 20px;
+  background-image: 
+    radial-gradient(circle, #FF4444 2px, transparent 2px),
+    radial-gradient(circle, #FF6B6B 1px, transparent 1px);
+  background-size: 10px 10px, 6px 6px;
+  background-position: 0 0, 3px 3px;
+  opacity: 0.6;
+}
+
+/* 像素风格加载动画 */
+.pixel-spinner {
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-radius: 2px;
+  border-top: 3px solid #ffffff;
+  animation: pixelSpin 1s linear infinite;
+}
+
+@keyframes pixelSpin {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(90deg); }
+  50% { transform: rotate(180deg); }
+  75% { transform: rotate(270deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* 像素风格进度条 */
+.pixel-progress-main {
+  position: relative;
+  overflow: hidden;
+}
+
+.pixel-progress-main::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  animation: pixelShine 2s infinite;
+}
+
+@keyframes pixelShine {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+.pixel-progress-bar-animated {
+  position: relative;
+  background: linear-gradient(
+    45deg,
+    #3b82f6 25%,
+    #60a5fa 25%,
+    #60a5fa 50%,
+    #3b82f6 50%,
+    #3b82f6 75%,
+    #60a5fa 75%
+  );
+  background-size: 8px 8px;
+  animation: pixelBarMove 1s linear infinite;
+}
+
+@keyframes pixelBarMove {
+  0% { background-position: 0 0; }
+  100% { background-position: 8px 8px; }
+}
+
+/* 像素风格进度项目 */
+.pixel-progress-item {
+  border: 2px solid #f3f4f6;
+  transition: all 0.2s ease;
+}
+
+.pixel-progress-item:hover {
+  border-color: #FF8E8E;
+  box-shadow: 0 4px 12px rgba(255, 68, 68, 0.1);
+}
+
+/* 像素风格状态文本 */
+.pixel-status {
+  font-family: 'SF Mono', 'Monaco', monospace;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+.pixel-warning {
+  font-family: 'SF Mono', 'Monaco', monospace;
+  font-weight: 600;
+}
+
+.pixel-error {
+  font-family: 'SF Mono', 'Monaco', monospace;
+  font-weight: 600;
+}
+
+.pixel-success {
+  font-family: 'SF Mono', 'Monaco', monospace;
+  font-weight: 600;
+}
+
+.pixel-info {
+  font-family: 'SF Mono', 'Monaco', monospace;
+  font-weight: 500;
+}
+
+/* 像素风格统计 */
+.pixel-stat {
+  font-family: 'SF Mono', 'Monaco', monospace;
+}
+
+/* 响应式设计优化 */
+@media (max-width: 640px) {
+  .pixel-title {
+    font-size: 2rem;
+    letter-spacing: 1px;
+  }
+  
+  .pixel-subtitle {
+    font-size: 1.2rem;
+  }
+  
+  .pixel-button-large {
+    font-size: 1rem;
+    letter-spacing: 1px;
+  }
+}
+
+/* 自定义滚动条 - 像素风格 */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(145deg, #FF4444, #FF6B6B);
+  border-radius: 6px;
+  border: 2px solid #ffffff;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(145deg, #FF6B6B, #FF4444);
+}
+
+/* 钱包适配器样式覆盖 */
+.wallet-adapter-button {
+  font-family: 'SF Mono', 'Monaco', monospace !important;
+  font-weight: 600 !important;
+  letter-spacing: 1px !important;
+  border-radius: 12px !important;
+  transition: all 0.2s ease !important;
+}
+
+.wallet-adapter-button-trigger {
+  background: linear-gradient(145deg, #FF4444, #FF6B6B) !important;
+  border: 2px solid #FF8E8E !important;
+}
+
+.wallet-adapter-button-trigger:hover:not([disabled]) {
+  background: linear-gradient(145deg, #FF6B6B, #FF4444) !important;
+  transform: translateY(-1px) !important;
+}
+
+.wallet-adapter-modal-wrapper {
+  font-family: 'SF Mono', 'Monaco', monospace !important;
+}
+
+.wallet-adapter-modal-title {
+  font-family: 'SF Mono', 'Monaco', monospace !important;
+  font-weight: 700 !important;
+  letter-spacing: 1px !important;
+}
+
+/* 全局背景纹理 */
+body {
+  background-attachment: fixed;
+  background-image: 
+    radial-gradient(circle at 25% 25%, rgba(255, 68, 68, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 75% 75%, rgba(255, 107, 107, 0.05) 0%, transparent 50%);
+}
